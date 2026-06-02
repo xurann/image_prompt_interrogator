@@ -1,0 +1,15 @@
+*.pyc
+.DS_Store
+__pycache__/
+.venv/
+.cog/
+.vscode/
+bench/
+cache/
+ci_env/
+clip-interrogator/
+clip_interrogator.egg-info/
+dist/
+prompts.csv
+skills/**/.venv/
+venv/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image Prompt Interrogator"
+  short_description: "Reverse-engineer image generation prompts with CLIP"
+  default_prompt: "Use $interrogate-image-prompts to analyze this image and generate a text-to-image prompt."
